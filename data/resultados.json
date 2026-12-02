@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-23",
+  "actualizado": "2026-12-02",
   "resultados": {
     "j01-1": [5, 4],
     "j01-2": [8, 2],
@@ -30,19 +30,25 @@
     "j05-3": [2, 1],
     "j05-4": [1, 5],
     "j05-5": [2, 5],
-    "j05-6": [1, 6]
+    "j05-6": [1, 6],
+    "j06-1": [4, 2],
+    "j06-2": [5, 7],
+    "j06-3": [7, 3],
+    "j06-4": [7, 2],
+    "j06-5": [1, 2],
+    "j06-6": [3, 4]
   },
   "_orden": "Orden de la clasificación oficial del Ayuntamiento. Solo se usa si 'ordenJornada' es la última jornada con resultados.",
-  "ordenJornada": 5,
+  "ordenJornada": 6,
   "orden": [
     "MELVIN",
     "Amigos de la Peña",
     "PLATA O PLOMO FC",
+    "La Competencia",
+    "Chocolate Sexy",
     "Astra Plosca Madrid",
     "Soccer 7",
     "Panza y Gloria",
-    "La Competencia",
-    "Chocolate Sexy",
     "CLUB PEN WIN",
     "F X MAC FC",
     "Inafuma Ibeben",
