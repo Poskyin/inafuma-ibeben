@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-18",
   "resultados": {
     "j01-1": [5, 4],
     "j01-2": [8, 2],
@@ -36,7 +36,13 @@
     "j06-3": [7, 3],
     "j06-4": [7, 2],
     "j06-5": [1, 2],
-    "j06-6": [3, 4]
+    "j06-6": [3, 4],
+    "j07-1": [2, 2],
+    "j07-2": [1, 2],
+    "j07-3": [2, 5],
+    "j07-4": [0, 6],
+    "j07-5": [5, 1],
+    "j07-6": [5, 3]
   },
   "_orden": "Orden de la clasificación oficial del Ayuntamiento. Solo se usa si 'ordenJornada' es la última jornada con resultados.",
   "ordenJornada": 6,
